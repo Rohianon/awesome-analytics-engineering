@@ -55,6 +55,7 @@ Analytics engineering bridges the gap between data engineering and data analysis
 - [re_data](https://github.com/re-data/re-data) - Open-source data reliability framework built on top of dbt.
 - [Montecarlo](https://www.montecarlodata.com/) - End-to-end data observability platform with automated anomaly detection and lineage.
 - [dbt-coverage](https://github.com/slidoapp/dbt-coverage) - Measure test and documentation coverage for your dbt project.
+- [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) - Data quality checks for market price data (OHLCV, dividends, splits) that score each file 0-100, explain every finding and can fail a CI run through its GitHub Action.
 
 ## Data Modeling
 
